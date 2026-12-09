@@ -1,6 +1,6 @@
 # Privacy Policy for Hero Defense: Shattered Crown
 
-**Last updated: 2026-07-16**
+**Last updated: 2026-12-08**
 
 This privacy policy describes how **Prince Forge** ("we", "us", or "our") handles
 information when you use the Hero Defense: Shattered Crown mobile application ("the App").
@@ -63,7 +63,7 @@ information as described in their respective privacy policies:
 
 #### Google Play Billing (In-App Purchases)
 - **Purpose**: Processes in-app purchases (crystal packs, essence packs,
-  Remove Ads, Crystal Blessing)
+  resource packs, Remove Ads, Crystal Blessing)
 - **Data collected**: Purchase tokens, transaction IDs, your Google account's
   purchase history (managed by Google Play, not by us)
 - **Use**: Verifying and fulfilling purchases, restoring previous purchases
@@ -89,8 +89,12 @@ information as described in their respective privacy policies:
 - **Purpose**: Collects anonymous usage analytics to help us understand how
   players interact with the game and identify issues
 - **Data collected**: App instance ID, device model, OS version, app version,
-  approximate region (country-level), in-game events (level start, level
-  complete, purchases, etc.). No personal identity, no advertising ID.
+  approximate region (country-level), in-game events. These events are
+  gameplay telemetry only: level starts/completions, wave progress, shop
+  and upgrade choices, spell casts, tutorial progress, ad funnel events
+  (started/completed), purchase funnel events, and difficulty-adjustment
+  metrics. No personal identity, no advertising ID, no free-text content
+  except via the feedback form described below.
 - **Use**: Aggregated and event-level analytics to improve game balance,
   identify crash-prone levels, and track retention
 - **Link**: [Firebase Analytics Privacy](https://firebase.google.com/support/privacy)
@@ -101,10 +105,12 @@ information as described in their respective privacy policies:
 - **Purpose**: Real-time crash reporting to help us diagnose and fix crashes
   that players experience
 - **Data collected**: Crash stack traces, device model, OS version, app version,
-  crash timing, custom breadcrumbs (current level, last action), and a
-  Crashlytics installation UUID. No personal identity, no advertising ID.
+  crash timing, custom breadcrumbs (current level, last action), in-app error
+  log messages, and a Crashlytics installation UUID. No personal identity, no
+  advertising ID.
 - **Use**: Automatically sends crash reports when the app crashes or encounters
-  a non-fatal error. We use these reports to identify and fix crash causes.
+  a non-fatal error. In-app error log messages are also forwarded as non-fatal
+  reports to aid debugging. We use these reports to identify and fix crash causes.
 - **Link**: [Firebase Crashlytics Privacy](https://firebase.google.com/support/privacy)
 - **Note**: Crashlytics also captures native (C++) crashes from the Godot
   engine via the Crashlytics NDK integration.
@@ -114,6 +120,30 @@ information as described in their respective privacy policies:
   Firebase on Android
 - **Data collected**: As described in Google's privacy policy
 - **Link**: [Google Privacy Policy](https://policies.google.com/privacy)
+
+#### In-App Update Checker
+- **Purpose**: Checks whether a newer version of the App is available
+- **Data collected**: The App sends an HTTP request to
+  `https://princeforge.github.io/shattered-crown/version.json` approximately
+  every 6 hours. The request transmits the device's IP address and a
+  standard HTTP user-agent string. No personal identity, no advertising ID,
+  and no gameplay data is sent.
+- **Use**: If a newer version is found, the App displays an update prompt.
+  The response is cached for 6 hours to minimize network requests.
+- **Opt-out**: This check only occurs while the App is running. No
+  background checks are performed when the App is closed.
+
+#### In-App Feedback Form
+- **Purpose**: Lets you voluntarily send us bug reports and suggestions
+  (via the "Report a Bug / Feedback" form in the App's menus)
+- **Data collected**: The text you type into the form, the category you
+  select, plus diagnostic context (app version, current level, device
+  performance tier). This is the only data the App transmits that you
+  author yourself — please do not include personal information in your
+  message.
+- **Use**: Submissions are logged to Firebase Analytics and Firebase
+  Crashlytics (as non-fatal reports) so we can read and act on them.
+- **Link**: [Firebase Privacy](https://firebase.google.com/support/privacy)
 
 ---
 
@@ -260,4 +290,6 @@ Website: **https://princeforge.github.io**
   including stack traces and breadcrumbs (current level, last action).
 - You can reset your ad ID, opt out of personalized ads, change your privacy choices,
   and clear your local data at any time.
+- **Feedback form**: text you type into the in-app feedback form is sent to
+  Firebase so we can read it — don't include personal info in your message.
 - Purchasing "Remove Ads" stops all ad-related data collection from your device.
