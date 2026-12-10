@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.4",
+  "latest_version": "1.0.11",
   "min_version": "1.0.0",
   "update_title": "Update Available!",
-  "update_message": "Version 1.0.4 adds in-app bug reporting, VRAM-compressed textures for faster download, and stability fixes.",
+  "update_message": "Version 1.0.11 fixes shop purchase tracking, improves analytics, and adds beta feedback protections.",
   "force_update": false
 }
